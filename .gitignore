@@ -1,0 +1,100 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyd
+*.pyo
+
+# Virtual environment
+.venv/
+venv/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+*.env
+
+# Django
+db.sqlite3
+*.sqlite3
+media/*
+!media/.gitkeep
+staticfiles/
+
+# Tooling
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Temporary files / logs
+*.log
+*.tmp
+*.temp
+*.bak
+~$*
+
+# IDE / OS
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
+
+# Sensitive local files
+secrets/
+credentials/
+
+*.pid
+*.err
+*.out
+# Respaldos y archivos temporales del an lisis DER
+*.backup
+esquema_sige_actual.txt
+modelos_actuales_sige.txt
+
+# Respaldos y archivos temporales del an lisis DER
+*.backup
+esquema_sige_actual.txt
+modelos_actuales_sige.txt
+
+modelos_nuevos_sige.txt
+
+# Respaldos locales de base de datos
+backups/
+*.dump
+*.backup
+# Archivos temporales de pruebas
+.tmp-tests/
+
+# Archivos de entorno y secretos
+.env
+.env.*
+!.env.example
+
+# Claves privadas y certificados
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+
+# Bases de datos locales
+*.sqlite
+*.sqlite3
+*.db
+
+# Respaldos adicionales
+*.sql
+*.dump
+*.bak
+
+# Archivos de credenciales
+credentials/
+secrets/
+
+# Material interno excluido
+/backend/
+/frontend/
+/media/
+/requirements.txt
+/.env.example
